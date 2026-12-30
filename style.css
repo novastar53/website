@@ -30,12 +30,11 @@ h1, h2, p, ul { margin: 0 }
 a, button { color: inherit; text-decoration: none; text-underline-offset: .24em }
 a:hover, button:hover { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 5px }
-nav, .links, .heading, footer { display: flex; align-items: baseline; gap: 1.6rem }
-nav, footer, .heading a { font-size: .875rem }
-nav { padding-top: clamp(1rem, 3vw, 2.25rem); font-weight: 500 }
-nav a, button, .links a, footer a { padding-block: .6rem }
+.links, .heading, footer { display: flex; align-items: baseline; gap: 1.6rem }
+.appearance, footer, .heading a { font-size: .875rem }
+.appearance { text-align: right; padding-top: clamp(1rem, 3vw, 2.25rem); font-weight: 500 }
+button, .links a, footer a { padding-block: .6rem }
 button {
-  margin-left: auto;
   padding-inline: 0;
   font: inherit;
   cursor: pointer;
@@ -97,15 +96,15 @@ footer {
 footer span { margin-right: auto }
 
 @media (max-width: 43rem) {
-  nav, footer, .heading { gap: 1rem }
-  nav, footer, .heading a { font-size: .8125rem }
+  footer, .heading { gap: 1rem }
+  .appearance, footer, .heading a { font-size: .8125rem }
   li a { grid-template-columns: 1fr; gap: .35rem; padding-block: .85rem }
   li span { font-size: 1.25rem }
   time { font-size: .75rem }
   header p { margin-top: 1rem }
 }
 @media (max-width: 23rem) {
-  nav, footer { gap: .7rem; font-size: .75rem }
+  footer { gap: .7rem; font-size: .75rem }
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth }
